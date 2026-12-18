@@ -1,0 +1,31 @@
+name: Script problem
+description: A script gives an error or a wrong result
+labels: [bug]
+body:
+  - type: dropdown
+    id: script
+    attributes:
+      label: Script
+      options:
+        - windows/Get-PatchStatus.ps1
+        - windows/Get-BitLockerReport.ps1
+        - windows/Get-LocalAdmins.ps1
+        - windows/Find-StaleADComputers.ps1
+        - linux/patch-status.sh
+        - macos/patch-status.sh
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS and version
+      placeholder: Windows 11 24H2 / Ubuntu 24.04 / macOS 15.2
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Paste the full error text. Remove computer names or anything private.
+    validations:
+      required: true

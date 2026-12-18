@@ -1,0 +1,16 @@
+name: Script idea
+description: Suggest a read-only script that would save IT teams time
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What question should the script answer?
+      placeholder: e.g. Which computers have a certificate expiring in the next 30 days?
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      placeholder: Windows / Linux / macOS / Active Directory / Microsoft 365
